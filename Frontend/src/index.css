@@ -1,0 +1,17 @@
+@import "tailwindcss";
+
+body{
+    background-color: #EDEDED;
+}
+table{
+    width: 100%;
+    border-collapse: collapse;
+    padding: 10px 20px;
+}
+tr th, tr td{
+    text-align: center;
+    padding: 10px 20px;
+}
+tr td{
+    border-bottom: 1px solid rgba(128, 128, 128, 0.349);
+}
